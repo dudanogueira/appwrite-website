@@ -41,12 +41,15 @@ npx create-next-app@latest && cd my-app
 ```
 
 When prompted, configure your project with these recommended settings:
+- ** What is your project named?** → my-app
+- **Would you like to use the recommended Next.js defaults?** → No, customize settings
 - **Would you like to use TypeScript?** → No
-- **Would you like to use ESLint?** → Yes
+- **Which linter would you like to use?** → ESLint
+- **Would you like to use React Compiler?** → No
 - **Would you like to use Tailwind CSS?** → No (unless you plan to use it)
-- **Would you like to use `src/` directory?** → Yes/No (either works for this tutorial)
+- **Would you like your code inside a `src/` directory?** → Yes/No (either works for this tutorial)
 - **Would you like to use App Router?** → Yes
-- **Would you like to customize the default import alias?** → No
+- **Would you like to customize the import alias (`@/*` by default)?** → No
 
 These settings will create a minimal Next.js setup that's perfect for getting started with Appwrite.
 {% /section %}
