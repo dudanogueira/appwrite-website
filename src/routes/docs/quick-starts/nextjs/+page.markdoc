@@ -174,5 +174,12 @@ export default LoginPage;
 {% section #step-6 step=6 title="All set" %}
 Run your project with `npm run dev` and open [Localhost on Port 3000](http://localhost:3000) in your browser.
 
+You can now access your project console and create our first user at Auth > Users > Create User
+
 Don't forget to add some CSS to suit your style.
+{% /section %}
+
+{% section #step-7 step=7 title="Ready to start building?" %}
+Check this [tutorial](/docs/tutorials/nextjs/step-1) for your next steps!
+
 {% /section %}
